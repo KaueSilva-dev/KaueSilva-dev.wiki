@@ -1,5 +1,3 @@
-# Criar e Configurar uma Conta de Serviço no Google Cloud para Cloud Run e Cloud SQL
-
 ## Passo 1: Criar a Conta de Serviço
 
 Execute o seguinte comando para criar uma nova conta de serviço:
